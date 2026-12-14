@@ -2,7 +2,7 @@ import React, { useId } from 'react';
 import { ThemePalette } from '../types/certificate';
 
 const OFFICIAL_HNSI_LOGO_URL =
-  '/assets/aistudio/Logo_hnsi-removebg-preview__2__12a377e8.png';
+  './assets/aistudio/Logo_hnsi-removebg-preview__2__12a377e8.png';
 
 /**
  * Official HNSI (Himpunan Nelayan Seluruh Indonesia) emblem image

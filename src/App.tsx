@@ -25,8 +25,8 @@ import {
 import { extractTransparentInk } from './utils/inkExtractor';
 import { getEmbeddedCertificateFontsCss } from './utils/fontEmbedder';
 
-const SIGNATURE_ASSET_URL = '/assets/aistudio/tt_agustar_16c95df8.jpeg';
-const STAMP_ASSET_URL = '/assets/aistudio/stempel_hnsi_kka_60fc393b.jpeg';
+const SIGNATURE_ASSET_URL = './assets/aistudio/tt_agustar_16c95df8.jpeg';
+const STAMP_ASSET_URL = './assets/aistudio/stempel_hnsi_kka_60fc393b.jpeg';
 
 const STORAGE_KEY_STATE = 'piagam_hnsi_studio_state_v2';
 const STORAGE_KEY_RECIPIENTS = 'piagam_hnsi_recipients_v1';
