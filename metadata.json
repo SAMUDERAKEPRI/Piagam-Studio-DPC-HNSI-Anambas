@@ -1,0 +1,6 @@
+{
+  "name": "Piagam Studio — DPC HNSI Anambas",
+  "description": "Studio desain piagam penghargaan profesional bergaya Canva untuk DPC HNSI Kabupaten Kepulauan Anambas dengan stempel dan tanda tangan transparan resolusi tinggi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
