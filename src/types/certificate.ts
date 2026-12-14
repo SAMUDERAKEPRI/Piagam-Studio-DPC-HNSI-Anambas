@@ -21,6 +21,7 @@ export interface OverlayTransform {
 
 export interface CertificateData {
   title: string;
+  titleSubtitle: string;
   certificateNumber: string;
   recipientIntro: string;
   recipientName: string;
@@ -59,6 +60,8 @@ export interface CertificateDesignSettings {
 
 export const DEFAULT_CERTIFICATE_DATA: CertificateData = {
   title: 'PIAGAM PENGHARGAAN',
+  titleSubtitle:
+    'DEWAN PIMPINAN CABANG HIMPUNAN NELAYAN SELURUH INDONESIA\nKABUPATEN KEPULAUAN ANAMBAS',
   certificateNumber: 'Nomor: 001/DPC-HNSI/KKA/XII/2026',
   recipientIntro: 'Diberikan kepada:',
   recipientName: 'Fetri Ardiansyah, S.St.Pi., M.Si.',

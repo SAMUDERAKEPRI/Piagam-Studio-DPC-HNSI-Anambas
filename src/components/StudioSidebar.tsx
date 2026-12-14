@@ -144,6 +144,18 @@ export const StudioSidebar: React.FC<StudioSidebarProps> = ({
 
             <div>
               <label className="mb-1 block text-xs font-semibold text-slate-700">
+                Deskripsi / Instansi di Bawah Judul
+              </label>
+              <textarea
+                rows={2}
+                value={data.titleSubtitle}
+                onChange={(e) => onChangeData({ titleSubtitle: e.target.value })}
+                className="w-full resize-none rounded-lg border border-slate-200 px-3 py-2 text-xs leading-relaxed text-slate-900 focus:border-slate-400 focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-slate-700">
                 Nomor Surat / Piagam
               </label>
               <input

@@ -147,7 +147,7 @@ export const CertificateCanvas: React.FC<CertificateCanvasProps> = ({
 
           <h1
             className={`font-display font-bold tracking-[0.06em] ${
-              isPortrait ? 'mt-4 text-[37px] leading-[1.15]' : 'mt-2.5 text-[33px] leading-[1.12]'
+              isPortrait ? 'mt-3.5 text-[36px] leading-[1.12]' : 'mt-2 text-[32px] leading-[1.1]'
             }`}
             style={{
               color: palette.titleColor,
@@ -159,9 +159,20 @@ export const CertificateCanvas: React.FC<CertificateCanvasProps> = ({
             {data.title || 'PIAGAM PENGHARGAAN'}
           </h1>
 
+          {data.titleSubtitle && (
+            <p
+              className={`font-sans whitespace-pre-line font-bold uppercase tracking-[0.065em] leading-[1.45] ${
+                isPortrait ? 'mt-1.5 text-[12.5px]' : 'mt-1 text-[11px]'
+              }`}
+              style={{ color: palette.orgTextColor }}
+            >
+              {data.titleSubtitle}
+            </p>
+          )}
+
           <p
             className={`font-sans font-semibold tracking-[0.01em] ${
-              isPortrait ? 'mt-2 text-[17px]' : 'mt-1 text-[15.5px]'
+              isPortrait ? 'mt-2 text-[16.5px]' : 'mt-1 text-[15px]'
             }`}
             style={{ color: palette.bodyTextColor }}
           >
